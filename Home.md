@@ -1,4 +1,4 @@
-Welcome to the DKLib wiki!
+Welcome to the DKGL wiki!
 
 DK API References
 
