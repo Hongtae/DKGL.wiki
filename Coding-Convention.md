@@ -62,20 +62,20 @@ bool GetName(String& name)
 }
 ```
 
-= 함수, 상수
+## 함수, 상수
 대문자로 시작한다.
 
-= 변수, 인스턴스
+## 변수, 인스턴스
 소문자로 시작함.
 
-= 매크로
+## 매크로
 대문자와 _ 로 구성함
 
 ```cpp
 #define SOME_MACRO_FOR_SOMETHING 20
 ```
 
-# 기타
+## 기타
 lambda 는 소문자로
 ```cpp
 auto lambda = [](){};
